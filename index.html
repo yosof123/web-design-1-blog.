@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A blog article about semantic HTML5 and modern web development">
-    <title>My Tech Blog - Getting Started with Semantic HTML5</title>
+    <meta name="description" content="A blog article about web development">
+    <title>My Tech Blog - Getting Started with HTML5</title>
 </head>
 <body>
 
@@ -23,29 +23,29 @@
         </nav>
     </header>
 
-    <hr>
-
     <!-- ======================================= -->
     <!-- TODO 3, 4 & 6: MAIN CONTENT WITH ARTICLE -->
     <!-- ======================================= -->
     <main>
         <article>
+
+            <!-- TODO 3: Article header -->
             <header>
-                <h2>Getting Started with Semantic HTML5</h2>
-                <p>By <strong>Noor Al-Hattab</strong> | <time datetime="2026-12-30">December 30, 2026</time></p>
+                <h2>Getting Started with HTML5</h2>
+                <p>By <strong>Noor Al-Hattab</strong> |
+                   <time datetime="2026-12-30">December 30, 2026</time></p>
             </header>
 
+            <!-- TODO 3: Article body -->
             <p>
-                Semantic HTML5 gives meaning to the structure of a web page instead of relying on generic containers.
-                When browsers, search engines, and screen readers understand the role of each section, pages become
-                easier to maintain and more accessible to everyone.
+                Semantic HTML5 gives clear structure and meaning to web pages by using elements that describe
+                the purpose of each section rather than relying on generic containers.
             </p>
-
-            <h3>Why Semantic Elements Matter</h3>
+            <h3>Why Semantic Markup Matters</h3>
             <p>
-                Using elements such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>,
-                <code>&lt;article&gt;</code>, and <code>&lt;footer&gt;</code> clarifies the document outline without
-                needing extra wrapper tags.
+                Using elements like <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>,
+                <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, and <code>&lt;footer&gt;</code> improves
+                accessibility, search engine indexing, and long-term maintainability.
             </p>
 
             <!-- TODO 4: Figure with image -->
@@ -56,22 +56,16 @@
                 <figcaption>Figure 1: Featured image (Nour.jpg) inside the article.</figcaption>
             </figure>
 
-            <p>
-                Combining clear headings, accurate dates with <code>&lt;time&gt;</code>, and descriptive captions
-                helps readers scan technical articles quickly and accurately.
-            </p>
-
             <!-- TODO 6: Embedded YouTube video -->
             <h3>Video Tutorial</h3>
             <iframe width="560" height="315"
                     src="https://www.youtube.com/embed/qz0aGYrrlhU"
-                    title="HTML Tutorial for Beginners"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-picture"
+                    title="Video tutorial"
+                    frameborder="0"
                     allowfullscreen></iframe>
+
         </article>
     </main>
-
-    <hr>
 
     <!-- ======================================= -->
     <!-- TODO 5: SIDEBAR -->
@@ -82,17 +76,14 @@
             <li><a href="#">CSS Flexbox Guide</a></li>
             <li><a href="#">JavaScript Basics</a></li>
             <li><a href="#">Responsive Design</a></li>
-            <li><a href="#">Web Accessibility Checklist</a></li>
+            <li><a href="#">Semantic HTML Best Practices</a></li>
         </ul>
 
         <h3>About the Author</h3>
         <p>
-            Student in Information Technology and Applied Sciences at Al-Aqsa University, interested in front-end
-            development, clean markup, and practical web projects.
+            Student at Al-Aqsa University focusing on web design, clean semantic markup, and front-end development.
         </p>
     </aside>
-
-    <hr>
 
     <!-- ======================================= -->
     <!-- TODO 7: PAGE FOOTER -->

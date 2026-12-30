@@ -5,12 +5,43 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="مقالة مدونة حول عناصر HTML الدلالية وتطوير الويب">
     <title>مدونتي التقنية - مقدمة في HTML الدلالي</title>
+    <style>
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            line-height: 1.7;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+        nav ul {
+            display: flex;
+            gap: 16px;
+            list-style: none;
+            padding: 0;
+        }
+        figure {
+            margin: 20px 0;
+        }
+        figure img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
+        iframe {
+            display: block;
+            max-width: 100%;
+            border: 0;
+        }
+        aside, footer {
+            margin-top: 28px;
+            padding-top: 16px;
+            border-top: 1px solid #ccc;
+        }
+    </style>
 </head>
 <body>
 
-    <!-- ======================================= -->
     <!-- TODO 1 & 2: ترويسة الصفحة والقائمة -->
-    <!-- ======================================= -->
     <header>
         <h1>مدونتي التقنية</h1>
         <nav aria-label="Main navigation">
@@ -23,25 +54,70 @@
         </nav>
     </header>
 
-    <!-- ======================================= -->
     <!-- TODO 3, 4 & 6: المحتوى الرئيسي والمقال -->
-    <!-- ======================================= -->
     <main>
         <article>
-
-            <!-- TODO 3: ترويسة المقال -->
             <header>
                 <h2>البداية مع عناصر HTML5 الدلالية</h2>
-                <p>بقلم <strong>نور الحطاب</strong> |
-                   <time datetime="2026-12-30">30 ديسمبر 2026</time></p>
+                <p>بقلم <strong>نور الحطاب</strong> | <time datetime="2026-12-30">30 ديسمبر 2026</time></p>
             </header>
 
-            <!-- TODO 3: نص المقال -->
             <p>
                 تمنح العناصر الدلالية في HTML5 بنية واضحة ومعنى محددًا لصفحات الويب بدل الاعتماد على حاويات عامة
                 لا توضّح وظيفة كل جزء.
             </p>
+
             <h3>أهمية الوسوم الدلالية</h3>
             <p>
-                استخدام عناصر مثل <code>&lt;header&gt;</code> و<code>&lt;nav&gt;</code> و<code>
-                    
+                استخدام عناصر مثل <code>&lt;header&gt;</code> و<code>&lt;nav&gt;</code> و<code>&lt;main&gt;</code>
+                و<code>&lt;article&gt;</code> و<code>&lt;aside&gt;</code> و<code>&lt;footer&gt;</code> يحسّن إتاحة الوصول،
+                وأرشفة محركات البحث، وسهولة الصيانة على المدى الطويل.
+            </p>
+
+            <!-- TODO 4: الشكل التوضيحي -->
+            <figure>
+                <img src="./Nour.jpg"
+                     alt="صورة زهرة صفراء ضمن مقالة المدونة"
+                     width="600"
+                     height="300">
+                <figcaption>الشكل 1: الصورة المرفقة (Nour.jpg) داخل المقالة.</figcaption>
+            </figure>
+
+            <!-- TODO 6: تضمين فيديو يوتيوب -->
+            <h3>شرح مرئي</h3>
+            <iframe width="560"
+                    height="315"
+                    src="https://www.youtube.com/embed/qz0aGYrrlhU"
+                    title="Video tutorial"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen></iframe>
+        </article>
+    </main>
+
+    <!-- TODO 5: الشريط الجانبي -->
+    <aside>
+        <h3>مقالات ذات صلة</h3>
+        <ul>
+            <li><a href="#">دليل CSS Flexbox</a></li>
+            <li><a href="#">أساسيات JavaScript</a></li>
+            <li><a href="#">التصميم المتجاوب</a></li>
+            <li><a href="#">أفضل ممارسات HTML الدلالي</a></li>
+        </ul>
+
+        <h3>عن الكاتب</h3>
+        <p>
+            طالبة في جامعة الأقصى، مهتمة بتصميم الويب، والترميز الدلالي النظيف، وتطوير الواجهات الأمامية.
+        </p>
+    </aside>
+
+    <!-- TODO 7: تذييل الصفحة -->
+    <footer>
+        <address>
+            للتواصل: <a href="mailto:info@myblog.com">info@myblog.com</a>
+        </address>
+        <p>&copy; 2026 مدونتي التقنية. جميع الحقوق محفوظة.</p>
+    </footer>
+
+</body>
+</html>
